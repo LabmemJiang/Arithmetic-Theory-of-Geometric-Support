@@ -1,6 +1,6 @@
 # Arithmetic Theory of Geometric Support
 
-**Kenan Jiang** · Eight preprints · [Mathematics collection](https://github.com/LabmemJiang/math#arithmetic-theory-of-geometric-support)
+**Kenan Jiang** · Twelve preprints · [Mathematics collection](https://github.com/LabmemJiang/math#arithmetic-theory-of-geometric-support)
 
 A divisor detects a cohomology class if its restriction to the divisor is nonzero. It supports the class if the class vanishes on the complement. These papers study how the two conditions are related for rational Hodge classes and how the degree of a divisor affects the arithmetic tests for support.
 
@@ -14,6 +14,10 @@ A divisor detects a cohomology class if its restriction to the divisor is nonzer
 | VI | [Finite Matrix Criteria for Support in Arbitrary Degree](VI-Support-Matrices/) | [9 pages](VI-Support-Matrices/main.pdf) | [Source](VI-Support-Matrices/main.tex) |
 | VII | [Growth of Support Loci and a Degree Criterion for Algebraic Cycles](VII-Support-Growth/) | [8 pages](VII-Support-Growth/main.pdf) | [Source](VII-Support-Growth/main.tex) |
 | VIII | [Rigidity in the Defining Degree and Failure of Low-Degree Detection](VIII-Detection-Rigidity/) | [16 pages](VIII-Detection-Rigidity/main.pdf) | [Source](VIII-Detection-Rigidity/main.tex) |
+| IX | [Asymptotic Ranks of Algebraic Cycles and the Hodge Conjecture](IX-Asymptotic-Ranks/) | [8 pages](IX-Asymptotic-Ranks/main.pdf) | [Source](IX-Asymptotic-Ranks/main.tex) |
+| X | [Recovering Geometric Support by Traces and Degeneration](X-Traces-and-Degeneration/) | [12 pages](X-Traces-and-Degeneration/main.pdf) | [Source](X-Traces-and-Degeneration/main.tex) |
+| XI | [Integral Supports and Multisections of Quadric Surface Bundles](XI-Quadric-Multisections/) | [15 pages](XI-Quadric-Multisections/main.pdf) | [Source](XI-Quadric-Multisections/main.tex) |
+| XII | [Degree Distributions of Algebraic Cycles on Self-Products](XII-Degree-Distributions/) | [6 pages](XII-Degree-Distributions/main.pdf) | [Source](XII-Degree-Distributions/main.tex) |
 
 ## Reading guide
 
@@ -32,6 +36,14 @@ A divisor detects a cohomology class if its restriction to the divisor is nonzer
 **VII.** The minimum codimension of a linear system supporting a given space of classes on its base locus eventually agrees with a Hilbert polynomial. Its leading term has a geometric interpretation. A test in one degree detects a bound on the total degree of cycle components spanning the space.
 
 **VIII.** The first theorem classifies smooth hypersurfaces on which a single divisor of the defining degree supports the entire primitive middle cohomology. Five families illustrate the opposite behaviour. All divisors through the defining degree can fail to detect any primitive middle class even at algebraic points of prescribed positive primitive Hodge rank.
+
+**IX.** On powers of a fixed variety, the ratio of numerical rank to Hodge rank tends to zero or to the reciprocal of a positive integer. A limsup strictly above one half characterizes the rational Hodge conjecture on all powers. The paper also gives a finite test.
+
+**X.** One CM elliptic curve recovers the ranks of cycle classes from odd geometric coniveau on every power. Degeneration recovers a common support for primitive coefficients with a degree bound from the general fibre.
+
+**XI.** Two families of quadric surface bundles distinguish integral and rational supports. For a cyclic isogeny of degree $N=n^2$ with $n=3^j$, the integral cost has order $\max(n,N/R)$ when horizontal generic degrees are capped at $R$. The rational cost drops from order $N$ to order $n$ at $R=2$.
+
+**XII.** For the families of Part XI, the paper computes the degrees needed to span a prescribed proportion of Hodge classes on a self-product. For a strict majority, the exponent of $n$ grows as a constant times the square root of the number of factors. The two families give different constants.
 
 The restriction maps used in the series are constructed in [Nodal sections and geometric support in primitive cohomology](https://github.com/LabmemJiang/nodal-primitive-support).
 
