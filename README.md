@@ -1,6 +1,6 @@
 # Arithmetic Theory of Geometric Support
 
-**Kenan Jiang** · Twelve preprints · [Mathematics collection](https://github.com/LabmemJiang/math#arithmetic-theory-of-geometric-support)
+**Kenan Jiang** · Twelve parts and four related preprints · [Mathematics collection](https://github.com/LabmemJiang/math#arithmetic-theory-of-geometric-support)
 
 A divisor detects a cohomology class if its restriction to the divisor is nonzero. It supports the class if the class vanishes on the complement. These papers study how the two conditions are related for rational Hodge classes and how the degree of a divisor affects the arithmetic tests for support.
 
@@ -46,6 +46,15 @@ A divisor detects a cohomology class if its restriction to the divisor is nonzer
 **XII.** For the families of Part XI, the paper computes the degrees needed to span a prescribed proportion of Hodge classes on a self-product. For a strict majority, the exponent of $n$ grows as a constant times the square root of the number of factors. The two families give different constants.
 
 The restriction maps used in the series are constructed in [Nodal sections and geometric support in primitive cohomology](https://github.com/LabmemJiang/nodal-primitive-support).
+
+## Related papers
+
+| Paper | PDF | LaTeX | Collection |
+| --- | --- | --- | --- |
+| [The Cost of Recovering Torsion Images by Integral Homomorphisms](torsion-image-queries/) | [7 pages](torsion-image-queries/main.pdf) | [Source](torsion-image-queries/main.tex) | [math](https://github.com/LabmemJiang/math/tree/main/torsion-image-queries) |
+| [Worst-Case Degrees of Abelian Subvarieties with Prescribed Torsion](torsion-realization-height/) | [5 pages](torsion-realization-height/main.pdf) | [Source](torsion-realization-height/main.tex) | [math](https://github.com/LabmemJiang/math/tree/main/torsion-realization-height) |
+| [Torsion Differences on Two Genus Four Curves in Elliptic Cubes](genus-four-torsion-differences/) | [11 pages](genus-four-torsion-differences/main.pdf) | [Source](genus-four-torsion-differences/main.tex) | [math](https://github.com/LabmemJiang/math/tree/main/genus-four-torsion-differences) |
+| [The Generalized Hodge Conjecture for the First Six Powers of Certain K3 Surfaces of Transcendental Rank Sixteen](k3-six-powers/) | [15 pages](k3-six-powers/main.pdf) | [Source](k3-six-powers/main.tex) | [math](https://github.com/LabmemJiang/math/tree/main/k3-six-powers) |
 
 ## Building the papers
 
